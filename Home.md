@@ -12,7 +12,7 @@
 + 更新 `git pull`
 
 ## 2. 初始化编译环境
-+ 执行 `./setup_faiss_env.sh`
++ 执行 `./setup_faiss_dev.sh`
 
 ## 3. 编译
 执行 `cmake . && make -j4`
