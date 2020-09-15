@@ -9,7 +9,8 @@
 
 ## 3. 其他可能依赖
 + apt-get install -y cmake  
-+ apt-get install -y g++
++ apt-get install -y g++  
++ apt-get install libopenblas-dev
 
 # 二. 编译
 ## 1. 下载
