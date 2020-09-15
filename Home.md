@@ -3,6 +3,13 @@
 ## 1. git lfs
 + ubuntu 安装: `sudo apt-get install -y git-lfs`
 + 初始化lfs: `git lfs install` 
+## 2. postgres数据库
++ apt-get install -y postgresql  
++ apt-get install -y libpq-dev
+
+## 3. 其他可能依赖
++ apt-get install -y cmake  
++ apt-get install -y g++
 
 # 二. 编译
 ## 1. 下载
