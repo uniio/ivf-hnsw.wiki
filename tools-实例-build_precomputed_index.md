@@ -36,4 +36,12 @@ sudo ./build_precomputed_index
 ```
 
 ### 5. 最终产出
-生成预索引文件 ：`split_1000/precomputed_idxs_000.ivecs` 等
+1. 生成预索引文件 ：`split_1000/precomputed_idxs_000.ivecs` 等
+2. 表batch_info相关batch 的no_precomputed_idx 字段变为false，说明创建预索引成功
+```
+servicedb=# select * from batch_info ;
+ batch | start_id |             ts             | valid | no_precomputed_idx
+-------+----------+----------------------------+-------+--------------------
+     0 |        0 | 2020-09-17 03:46:41.293771 | t     | f
+     1 |        0 | 2020-09-17 03:47:57.933737 | t     | f
+```
