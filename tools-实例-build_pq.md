@@ -1,4 +1,3 @@
-## build_pq
 ### 1. 说明：
 ### 2. 作用：
 * 生成models/下 乘积量化文件
@@ -14,6 +13,7 @@ learn 文件 ：data/bigann_learn.bvecs [使用sift1b数据]
 centroids 文件: data/centroids_sift1b.fvecs
 ```
 #### 3.3 数据库依赖
+可以执行`./setup_db.sh`生成所有数据库依赖
 ```
 // 初始需要 truncate 这张表
 servicedb=# select * from pq_info ;
