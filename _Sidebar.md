@@ -1,9 +1,8 @@
 ## Getting Started
 
-* [Getting Started with Kingfisher](https://github.com/orcadt/ivf-hnsw/wiki)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [环境配置](https://github.com/orcadt/ivf-hnsw/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+    * [包依赖](https://github.com/orcadt/ivf-hnsw/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+    * [Postgesql数据库配置](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 
 ## Migration Guide
 
