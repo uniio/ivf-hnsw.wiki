@@ -34,3 +34,10 @@ sudo ./build_pq
 3. 生成Norm PQ codebook：models/1/norm_pq16_nsubc64.opq
 4. 生成OPQ ：models/1/matrix_pq16_nsubc64.opq
 5. 表pq_info插入一条记录:VALUES(1, TRUE, 64)
+```
+servicedb=# select * from pq_info;
+ ver | with_opq | nsubc
+-----+----------+-------
+   1 | t        |    64
+(1 row)
+```
