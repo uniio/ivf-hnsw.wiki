@@ -15,11 +15,10 @@
 
 ## 运行tools实例
 
-* [postgres数据库常见错误]()
-
-
 * [build_pq](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_pq)
 * [build_precomputed_index](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_precomputed_index)
 * [build_index](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_index)
 
 ## 常见问题
+
+* [postgres数据库常见错误](https://github.com/orcadt/ivf-hnsw/wiki/%E5%B8%B8%E8%A7%81%E9%94%99%E8%AF%AF%E6%80%BB%E7%BB%93)
