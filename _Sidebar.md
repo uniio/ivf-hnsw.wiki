@@ -6,19 +6,16 @@
 
 ## faiss_decouple 分支
 
-* [下载](https://github.com/orcadt/ivf-hnsw/wiki/faiss_decouple-%E5%88%86%E6%94%AF)
-* [todo]()
+* [下载编译](https://github.com/orcadt/ivf-hnsw/wiki/faiss_decouple-%E5%88%86%E6%94%AF)
 
 ## vector_db 分支
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [Todo]()
+
 
 ## 运行tools实例
 
-* [build_pq](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [build_precomputed_index](http://stackoverflow.com/search?q=kingfisher)
-* [build_index](https://github.com/onevcat/Kingfisher/issues/new)
+* [build_pq](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_pq)
+* [build_precomputed_index](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_precomputed_index)
+* [build_index](https://github.com/orcadt/ivf-hnsw/wiki/tools-%E5%AE%9E%E4%BE%8B-build_index)
 
