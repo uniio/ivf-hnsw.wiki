@@ -8,7 +8,7 @@
 执行 `./setup_faiss_dev.sh`
 
 ## 3. 编译
-执行 `./setup_env_dev.sh` 设置ivf-hnsw头文件
+执行 `./setup_env_dev.sh` 设置ivf-hnsw头文件    
 执行 `cmake . && make -j4`  
 可以进入tools或test执行编译验证编译是否正常
 
