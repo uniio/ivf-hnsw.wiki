@@ -15,7 +15,7 @@
 3. 量化器 ：models/hnsw_M16_ef210.bin 和 models/hnsw_M16_ef210.ivecs
 4. 码本：modes/1/matrix_pq16_nsubc64.opq 和 norm_pq16_nsubc64.opq 以及 pq16_nsubc64.opq
 5. 预索引文件: precomputed_idxs_000.ivecs  //注意检查文件名不带sift1b且是03lu%形式
-   修改文件名命令：ls precomputed_idxs_sift1b_* | awk -F_ '{print "mv "$0" "$1"_"$2"_"$4""}' | bash
+   修改文件名命令：ls precomputed_idxs_sift1b_* | awk -F_ '{print "mv "$0" "$1"_"$2"_"$4""}' | sudo bash
 ```
 #### 3.3 数据库依赖
 可以先执行`./setup_db.sh`生成所有数据库依赖
