@@ -8,6 +8,6 @@
 执行 `cmake . && make -j4`  
 可以进入tools或test执行编译验证编译是否正常
 
-## 4. 将ivf-hnsw编译生成的库文件和头文件打包到指定目录
+## 3. 将ivf-hnsw编译生成的库文件和头文件打包到指定目录
 执行 `make install`
 当前会将所需头文件和库文件安装到`./IVF_Release`目录
