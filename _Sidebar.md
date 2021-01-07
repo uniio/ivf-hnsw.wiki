@@ -8,7 +8,7 @@
 
 ## delete_vid 分支
 
-* [下载编译](https://github.com/orcadt/ivf-hnsw/wiki/delete_vid-%E5%88%86%E6%94%AF)
+* [下载](https://github.com/orcadt/ivf-hnsw/wiki/delete_vid-%E5%88%86%E6%94%AF)
 * [编译](https://github.com/orcadt/ivf-hnsw/wiki/delete_vid-%E5%88%86%E6%94%AF#2-%E7%BC%96%E8%AF%91)
 * [安装](https://github.com/orcadt/ivf-hnsw/wiki/delete_vid-%E5%88%86%E6%94%AF#3-%E5%B0%86ivf-hnsw%E7%BC%96%E8%AF%91%E7%94%9F%E6%88%90%E7%9A%84%E5%BA%93%E6%96%87%E4%BB%B6%E5%92%8C%E5%A4%B4%E6%96%87%E4%BB%B6%E6%89%93%E5%8C%85%E5%88%B0%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95)
 
